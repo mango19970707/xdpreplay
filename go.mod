@@ -1,6 +1,6 @@
 module xdpReplayDemo
 
-go 1.23.6
+go 1.25.0
 
 require (
 	github.com/google/gopacket v1.1.19
@@ -9,7 +9,7 @@ require (
 )
 
 require (
-	github.com/cilium/ebpf v0.4.0 // indirect
+	github.com/cilium/ebpf v0.22.0 // indirect
 	github.com/vishvananda/netns v0.0.0-20191106174202-0a2b9b5464df // indirect
-	golang.org/x/sys v0.1.0 // indirect
+	golang.org/x/sys v0.43.0 // indirect
 )
